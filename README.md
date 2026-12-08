@@ -1,6 +1,6 @@
 # Project portfolio
 
-A single-page project portfolio. Everything on the page, including the figures, lives in `index.html`. There is no build step.
+A single-page project portfolio. The page is `index.html`. Figures are compressed WebP files in `images/`. There is no build step.
 
 ## Run locally
 
